@@ -1,4 +1,4 @@
-# Contributing to Awesome Neuroscience
+# Contributing to Awesome Hands-on Neuroscience
 
 Thank you for your interest in contributing! This project aims to be a comprehensive, curated educational resource for students and researchers learning neuroscience through hands-on computation.
 

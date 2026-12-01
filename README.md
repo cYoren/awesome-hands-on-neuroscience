@@ -2,45 +2,23 @@
 
 > Practical neuroscience research methods explored through executable code — from spiking neurons to whole-brain imaging and deep learning on brain data.
 
-This repository contains **23 ready-to-run Jupyter notebooks** covering spiking neural networks, modern connectomics, brain-wide electrophysiology, cellular atlases, whole-brain imaging, and deep learning on brain data, alongside a curated list of the best open resources in the field.
+This list has two parts, and the difference matters:
 
-**Who is this for?** Students, early-career researchers, and anyone curious about how we study the brain with code. No neuroscience background required for the introductory notebooks — just Python and curiosity.
+1. **Tutorial notebooks written for this repository.** Twenty-three end-to-end Jupyter notebooks, each a complete analysis rather than a link to a tool: simulate a cortical column, run a diffusion pipeline, decode a brain state. They are original teaching material maintained here.
+2. **A curated index of independent resources.** Courses, tutorials, textbooks, software, datasets, atlases and papers written and maintained by other people. Nothing in this part was produced by this repository's maintainer.
+
+**Who is the notebook part for?** Students, early-career researchers, and anyone curious about how the brain is studied with code. The introductory notebooks assume Python and curiosity, not a neuroscience background.
 
 **How is this different from other Awesome lists?**
 
-- **[Awesome Neuroscience](https://github.com/analyticalmonk/awesome-neuroscience)** — a directory of neuroscience libraries and learning resources across multiple languages. No executable code.
-- **[Awesome Computational Neuroscience](https://github.com/eselkin/awesome-computational-neuroscience)** — a directory of researchers and graduate programs worldwide. No tutorials or tools.
+- **[Awesome Neuroscience](https://github.com/analyticalmonk/awesome-neuroscience)** — a directory of neuroscience libraries and learning resources across multiple languages, with no executable code.
+- **[Awesome Computational Neuroscience](https://github.com/eselkin/awesome-computational-neuroscience)** — a directory of researchers and graduate programs worldwide, with no tutorials or tools.
 
-This list is a **hands-on collection**: every notebook is a runnable, end-to-end workflow covering a complete analysis — not just a link to an external tool.
-
-## Start Here: no neuroscience or coding background required
-
-**First lesson (about 20 minutes):** start with [BCI Neural Decoding](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/22_bci_neural_decoding.ipynb). It creates its own small dataset—no account, download, or brain-data file needed. Install only the lightweight starter tools, open the notebook, then use **Run All** / run cells from top to bottom:
-
-```bash
-python -m pip install jupyterlab numpy matplotlib scikit-learn
-jupyter lab notebooks/22_bci_neural_decoding.ipynb
-```
-
-Each new notebook identifies a **default path** that works locally and an **optional real-data path**. Complete the default path first; live datasets may require an account, internet access, acceptance of data terms, or a larger download.
-
-**No local Python yet?** Create a GitHub Codespace from the repository's **Code** menu, run the same two commands in its terminal, and open the notebook in the browser. This avoids installing Python on your own computer.
-
-### Suggested learning route
-
-1. **First code and decoding:** 22 BCI Neural Decoding → 23 Neural Foundation Models.
-2. **Neural populations:** 19 CEBRA Neural Manifolds → 18 IBL Brain-wide Neuropixels.
-3. **Circuits and cells:** 16 Fly Connectome → 17 MICrONS → 20 Allen Spatial Transcriptomics.
-4. **Real data infrastructure:** 21 DANDI & NWB Streaming, then BIDS (14).
-
----
+The curated part below complements those directories with hands-on material; the notebook part is the part those lists do not have.
 
 ## Contents
 
-- [Getting Started](#getting-started)
-- [Start Here](#start-here-no-neuroscience-or-coding-background-required)
-  - [Suggested Learning Route](#suggested-learning-route)
-- [Notebooks](#notebooks)
+- [Tutorial Notebooks](#tutorial-notebooks)
   - [Computational Neuroscience](#computational-neuroscience)
   - [Connectomics & Circuit Neuroscience](#connectomics--circuit-neuroscience)
   - [Structural Neuroimaging](#structural-neuroimaging)
@@ -52,7 +30,8 @@ Each new notebook identifies a **default path** that works locally and an **opti
   - [Deep Learning & AI](#deep-learning--ai)
   - [Data Standards & Workflows](#data-standards--workflows)
 - [Curated Resources](#curated-resources)
-  - [Learning Platforms & Courses](#learning-platforms--courses)
+  - [Courses and Structured Tutorials](#courses-and-structured-tutorials)
+  - [Hands-On Tutorials from Other Projects](#hands-on-tutorials-from-other-projects)
   - [Textbooks (Free)](#textbooks-free)
   - [Software Tools](#software-tools)
   - [Open Datasets](#open-datasets)
@@ -60,56 +39,9 @@ Each new notebook identifies a **default path** that works locally and an **opti
   - [Community](#community)
   - [Key Papers](#key-papers)
 
----
+## Tutorial Notebooks
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10+
-- JupyterLab
-- ~2 GB free disk space for sample datasets (downloaded automatically by the notebooks)
-- For neuroimaging CLI notebooks (09, 10, 11): FSL, AFNI, or MRtrix3 installed on your system (links in the Software Tools section below)
-
-Notebooks 01, 02, 05, and 14 are beginner-friendly (basic Python/NumPy). Notebooks 03, 04, 06, 08, and 15 are intermediate (linear algebra, signal processing). Notebooks 07, 09, 10, 11, 12, and 13 are advanced (neuroimaging concepts, CLI tools, deep learning).
-
-### Quick Setup
-
-```bash
-# Clone the repo
-git clone https://github.com/cYoren/awesome-hands-on-neuroscience.git
-cd awesome-hands-on-neuroscience
-
-# Option A: pip
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-
-# Option B: conda
-conda env create -f environment.yml
-conda activate hands-on-neuroscience
-
-# Launch
-jupyter lab notebooks/
-```
-
-> **Note — system dependencies:** Notebooks 04 (NetPyNE) installs NEURON automatically via pip on Linux/macOS. Notebooks 09 (FSL), 10 (AFNI), and 11 (MRtrix3) require those CLI tools to be pre-installed on your system; see each tool's official installation guide. The `datalad` package (notebook 14) additionally requires `git-annex` from your system package manager (`apt install git-annex` / `brew install git-annex`).
-
-> **Note — deep learning:** Notebooks 12 and 13 require PyTorch and PyTorch Geometric. These are included in `requirements.txt` but are large downloads (~1 GB). If you only need the other notebooks, you can skip them: comment out the `torch` lines in `requirements.txt` before running `pip install`.
-
-### Download Sample Data (Optional)
-
-Notebooks download the data they need automatically. To pre-fetch everything at once:
-
-```bash
-bash scripts/setup_data.sh --all
-```
-
----
-
-## Notebooks
-
-Each notebook is self-contained with setup instructions, inline explanations, and references. Click the title to open.
+Each notebook is self-contained, with setup notes, inline explanation and references. They run in order of difficulty; the suggested route and the install steps are in the Footnotes section, so this part stays a list. Click a title to open the notebook.
 
 ### Computational Neuroscience
 
@@ -155,8 +87,8 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 
 - [Brain Decoding with Deep Learning](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/12_deep_learning_brain_decoding.ipynb) - Train a CNN to decode visual categories from fMRI and compare to an SVM baseline using PyTorch and Nilearn.
 - [Graph Neural Networks on Connectomes](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/13_graph_neural_networks_connectome.ipynb) - Model the brain as a graph and build a Graph Attention Network for subject classification using PyTorch Geometric.
-- [BCI Neural Decoding](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/22_bci_neural_decoding.ipynb) - **Start here:** decode synthetic spike counts into hand velocity with a plain NumPy Ridge decoder, then learn how FALCON/DANDI benchmarks extend the idea.
-- [Neural Foundation Models](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/23_neural_foundation_models.ipynb) - **Start here after 22:** compare simple within-session and pooled models on an unseen-session/unseen-stimulus prediction task, then orient to pretrained neural models.
+- [BCI Neural Decoding](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/22_bci_neural_decoding.ipynb) - **Recommended first notebook:** decode synthetic spike counts into hand velocity with a plain NumPy Ridge decoder, then learn how FALCON/DANDI benchmarks extend the idea.
+- [Neural Foundation Models](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/23_neural_foundation_models.ipynb) - **Recommended second notebook:** compare simple within-session and pooled models on an unseen-session/unseen-stimulus prediction task, then orient to pretrained neural models.
 
 ### Data Standards & Workflows
 
@@ -164,13 +96,14 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [Brain Annotation Maps](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/15_neuromaps_brain_annotations.ipynb) - Map brain statistics onto surfaces, compare against receptor and gene expression atlases, and run spin tests using Neuromaps.
 - [DANDI & NWB Remote Streaming](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/21_dandi_nwb_streaming.ipynb) - Discover a public NWB asset through DANDI, inspect it with HTTP range reads, and use bounded data slices without a full download.
 
----
-
 ## Curated Resources
 
-### Learning Platforms & Courses
+Everything in this part is written by other people and linked, not vendored. Resources are grouped by what you do with them.
+
+### Courses and Structured Tutorials
 
 - [Neuromatch Academy](https://neuromatch.io/) - Free computational neuroscience summer school with hands-on tutorials.
+- [Neuromatch Computational Neuroscience Course](https://compneuro.neuromatch.io/) - Full public course material from Neuromatch Academy, open for self-study.
 - [Neurohackademy](https://neurohackademy.org/) - Neuroimaging and data science summer institute, with full lecture videos on YouTube.
 - [INCF Training Space](https://training.incf.org/) - Curated neuroscience training materials from the International Neuroinformatics Coordinating Facility.
 - [MIT 9.40 — Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/) - Free MIT OpenCourseWare lecture series on neural computation.
@@ -179,8 +112,22 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [AFNI Bootcamp](https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/educational/bootcamp_recordings.html) - Free video lectures on fMRI analysis from the NIMH.
 - [FSL Course](https://open.win.ox.ac.uk/pages/fslcourse/website/) - Oxford's open neuroimaging analysis course covering FSL tools.
 - [Andy's Brain Book](https://andysbrainbook.readthedocs.io/) - Practical walkthrough of FSL, AFNI, SPM, and FreeSurfer for beginners.
-- [MNE-Python Tutorials](https://mne.tools/stable/auto_tutorials/index.html) - Official step-by-step tutorial series for MEG and EEG analysis.
+- [Mike X Cohen's Teaching Site](https://mikexcohen.com/) - Lectures and code on analysing neural time series data.
+- [EEGLAB Tutorials](https://eeglab.org/tutorials/) - Step-by-step tutorials for ERP and spectral analysis of EEG in MATLAB.
+- [FieldTrip Tutorials](https://www.fieldtriptoolbox.org/tutorial/) - Practical tutorials covering the FieldTrip toolbox for MEG and EEG analysis.
+
+### Hands-On Tutorials from Other Projects
+
+- [Nipype Tutorial](https://miykael.github.io/nipype_tutorial/) - Step-by-step Python workflows that wrap FSL, FreeSurfer, ANTs, and SPM.
 - [Nilearn Examples Gallery](https://nilearn.github.io/stable/auto_examples/index.html) - Dozens of worked fMRI analysis examples using Python.
+- [MNE-Python Tutorials](https://mne.tools/stable/auto_tutorials/index.html) - Official step-by-step tutorial series for MEG and EEG analysis.
+- [Brian2 Tutorials](https://brian2.readthedocs.io/en/stable/resources/tutorials/index.html) - Official simulator tutorials from the first neuron to network analysis.
+- [Allen Brain Cell Atlas Tutorials](https://alleninstitute.github.io/abc_atlas_access/) - Notebooks for querying single-cell and spatial transcriptomics atlases.
+- [DANDI Documentation](https://docs.dandiarchive.org/) - Guides for publishing, finding, and streaming NWB data from the DANDI Archive.
+- [BIDS Examples](https://github.com/bids-standard/bids-examples) - Example datasets and code for learning the BIDS folder structure.
+- [CAVEclient Tutorials](https://caveconnectome.github.io/CAVEclient/) - Notebooks for exploring connectomics data such as MICrONS.
+- [CEBRA Demos](https://cebra.ai/docs/demos.html) - Demonstration notebooks for behaviour-conditioned neural embeddings.
+- [Open Neuroscience](https://open-neuroscience.com/) - Directory of open-source projects with runnable examples across the field.
 
 ### Textbooks (Free)
 
@@ -209,6 +156,7 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [MNE-Python](https://mne.tools/) - MEG and EEG data analysis, preprocessing, and source modeling.
 - [NiBabel](https://nipy.org/nibabel/) - Read and write common neuroimaging file formats in Python.
 - [PyBIDS](https://bids-standard.github.io/pybids/) - Programmatic querying of BIDS-formatted datasets.
+- [Nipype](https://nipype.readthedocs.io/) - Uniform Python interface to FSL, SPM, ANTs, and FreeSurfer.
 - [Neuromaps](https://netneurolab.github.io/neuromaps/) - Brain annotation mapping and spatial null models.
 - [Brainspace](https://brainspace.readthedocs.io/) - Gradient analysis of brain connectivity and cortical organization.
 - [NetNeuroTools](https://netneurotools.readthedocs.io/) - Utilities for network neuroscience and connectome analysis.
@@ -217,7 +165,12 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [CAVEclient](https://caveclient.readthedocs.io/) - Access chunked EM, segmentation, and annotation data including MICrONS.
 - [ONE](https://int-brain-lab.github.io/ONE/) - Programmatic access to International Brain Laboratory data.
 - [CEBRA](https://cebra.ai/) - Contrastive representation learning for behavioral and neural data.
-- [PyNWB](https://pynwb.readthedocs.io/) and [DANDI](https://www.dandiarchive.org/) - Create, read, and discover Neurodata Without Borders datasets.
+- [PyNWB](https://pynwb.readthedocs.io/) - Create, read, and share Neurodata Without Borders files.
+- [SpikeInterface](https://spikeinterface.readthedocs.io/) - Python framework for spike sorting, curation, and quality metrics.
+- [Neo](https://neo.readthedocs.io/) - Common data model for electrophysiology across recording formats.
+- [Elephant](https://elephant.readthedocs.io/) - Analysis of electrophysiology data: spike trains, statistics, and causality.
+- [Braindecode](https://braindecode.org/) - Deep learning on EEG, MEG, and other brain signals.
+- [MOABB](https://moabb.neurotechx.com/) - Benchmarking framework for brain-computer interface pipelines.
 
 #### Computational Neuroscience Simulators
 
@@ -227,6 +180,8 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [Neurolib](https://github.com/neurolib-dev/neurolib) - Whole-brain neural mass modeling and parameter fitting.
 - [NEST](https://www.nest-simulator.org/) - Large-scale spiking neural network simulator for point neurons.
 - [The Virtual Brain](https://www.thevirtualbrain.org/) - Web-based whole-brain simulation and personalized brain modeling.
+- [LFPy](https://lfpy.readthedocs.io/) - Multicompartment neuron models embedded in extracellular environments.
+- [HNN-Core](https://jonescompneurolab.github.io/hnn-core/) - Reveal the physiology behind MEG and EEG signals with detailed network models.
 
 ### Open Datasets
 
@@ -235,9 +190,13 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 - [UK Biobank](https://www.ukbiobank.ac.uk/) - Population-scale biomedical data with a large brain imaging substudy.
 - [ADNI](https://adni.loni.usc.edu/) - Alzheimer's Disease Neuroimaging Initiative longitudinal dataset.
 - [ABCD Study](https://abcdstudy.org/) - Longitudinal brain development data from over 10,000 children.
+- [OASIS](https://www.oasis-brains.org/) - Open access series of imaging studies, with a longitudinal aging and dementia cohort.
+- [ABIDE](https://fcon_1000.projects.nitrc.org/indi/abide/) - Autism Brain Imaging Data Exchange: resting-state fMRI across sites.
+- [Natural Scenes Dataset](https://naturalscenesdataset.org/) - 7T fMRI responses to tens of thousands of natural images, used for visual decoding.
+- [BCI Competition IV](https://www.bbci.de/competition/iv/) - Standard motor-imagery and EEG decoding datasets with evaluation code.
 - [Allen Brain Atlas](https://portal.brain-map.org/) - Gene expression, cell type, and connectivity data across the brain.
-- [NeuroVault](https://neurovault.org/) - Public repository for sharing statistical brain maps and ROIs.
 - [INDI](http://fcon_1000.projects.nitrc.org/) - International Neuroimaging Data-sharing Initiative for resting-state fMRI.
+- [NeuroVault](https://neurovault.org/) - Public repository for sharing statistical brain maps and ROIs.
 - [PhysioNet](https://physionet.org/) - Physiological and clinical signal datasets including EEG and ECG.
 - [CRCNS](https://crcns.org/) - Collaborative Research in Computational Neuroscience data repository.
 - [MaleCNS Connectome](https://male-cns.janelia.org/) - Whole-central-nervous-system Drosophila connectivity data and neuPrint access.
@@ -273,7 +232,7 @@ Each notebook is self-contained with setup instructions, inline explanations, an
 
 ### Key Papers
 
-These papers shaped the methods used in this repository.
+These papers shaped the methods used in the notebooks above.
 
 #### Reviews & Foundational
 
@@ -298,7 +257,7 @@ These papers shaped the methods used in this repository.
 
 #### Deep Learning in Neuroscience
 
-- [Distributed and overlapping representations of faces and objects in ventral temporal cortex](https://doi.org/10.1126/science.1063736) - Haxby et al. (2001). Canonical fMRI decoding dataset used in notebook 02 and 12. *Science*, 293(5539), 2425–2430.
+- [Distributed and overlapping representations of faces and objects in ventral temporal cortex](https://doi.org/10.1126/science.1063736) - Haxby et al. (2001). Canonical fMRI decoding dataset used in notebooks 02 and 12. *Science*, 293(5539), 2425–2430.
 - [neuromaps: structural and functional interpretation of brain maps](https://doi.org/10.1038/s41592-022-01625-w) - Markello et al. (2022). *Nat. Methods*, 19, 1472–1479.
 - [The graph neural network model](https://doi.org/10.1109/TNN.2008.2005605) - Scarselli et al. (2009). *IEEE Trans. Neural Netw.*, 20(1), 61–80.
 - Turner, N.L. et al. (2022). Reconstruction of neocortex: Organelles, compartments, cells, circuits, and activity. *Cell*, 185(6), 1082–1100.e24.
@@ -308,27 +267,68 @@ These papers shaped the methods used in this repository.
 - Teeters, J.L. et al. (2015). Neurodata Without Borders: Creating a common data format for neurophysiology. *Neuron*, 88(4), 629–634.
 - Wang, S. et al. (2025). Foundation model of neural activity predicts response to new stimulus types. *Nature*. https://doi.org/10.1038/s41586-025-08829-y
 
----
-
 ## Footnotes
 
-### Full Installation and Notebook Guide
+### Getting Started
 
-**Choose a notebook before installing everything.** Notebooks 22 and 23 are the recommended beginner route and need only the small starter install shown above. The full environment supports every notebook but includes large or platform-specific scientific packages.
+#### Prerequisites
 
-| Route | Notebooks | What you need by default |
-| --- | --- | --- |
-| Beginner | 22, 23 | Python, Jupyter, NumPy, Matplotlib, scikit-learn |
-| Intermediate | 02, 05, 06, 14, 18, 19, 20, 21 | Basic Python; some notebooks use optional downloads or cloud services |
-| Advanced | 03, 04, 07–13, 16, 17 | Domain background and/or specialized system software, deep-learning packages, or real-data service access |
+- Python 3.10+
+- JupyterLab
+- About 2 GB of free disk space for the sample datasets the notebooks download themselves
+- For the neuroimaging CLI notebooks (09, 10, 11): FSL, AFNI, or MRtrix3 installed on your system
 
-**Full local setup**
+Notebooks 01, 02, 05, and 14 are beginner-friendly (basic Python and NumPy). Notebooks 03, 04, 06, 08, and 15 are intermediate (linear algebra, signal processing). Notebooks 07, 09, 10, 11, 12, and 13 are advanced (neuroimaging concepts, CLI tools, deep learning).
+
+#### Where to start
+
+Begin with the BCI Neural Decoding notebook (listed under Deep Learning & AI): it builds its own small dataset, so it needs no account, download, or brain-data file. Install only the lightweight starter tools, open it in JupyterLab, then use **Run All** or run the cells from top to bottom.
+
+```bash
+python -m pip install jupyterlab numpy matplotlib scikit-learn
+jupyter lab notebooks/22_bci_neural_decoding.ipynb
+```
+
+Each notebook names a **default path** that works locally and an **optional real-data path**. Finish the default path first; live datasets may need an account, internet access, acceptance of data terms, or a larger download.
+
+No local Python yet? Create a GitHub Codespace from the repository's **Code** menu, run the same two commands in its terminal, and open the notebook in the browser. That avoids installing Python on your own computer.
+
+#### Suggested learning route
+
+1. First code and decoding: BCI Neural Decoding, then Neural Foundation Models.
+2. Neural populations: CEBRA Neural Manifolds, then IBL Brain-wide Neuropixels.
+3. Circuits and cells: Fly neuPrint Structural Paths, then MICrONS Functional Connectomics, then Allen Spatial Transcriptomics.
+4. Real data infrastructure: DANDI & NWB Remote Streaming, then BIDS & Data Conversion.
+
+#### Quick setup
 
 ```bash
 # Clone the repo
- git clone https://github.com/cYoren/awesome-hands-on-neuroscience.git
- cd awesome-hands-on-neuroscience
+git clone https://github.com/cYoren/awesome-hands-on-neuroscience.git
+cd awesome-hands-on-neuroscience
 
+# Option A: pip
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+# Option B: conda
+conda env create -f environment.yml
+conda activate hands-on-neuroscience
+
+# Launch
+jupyter lab notebooks/
+```
+
+#### Full setup and system notes
+
+The full environment supports every notebook, at the cost of large or platform-specific packages.
+
+- Beginner route: BCI Neural Decoding and Neural Foundation Models need only Python, Jupyter, NumPy, Matplotlib, and scikit-learn.
+- Intermediate: 02, 05, 06, 14, 18, 19, 20, and 21 need basic Python; some use optional downloads or cloud services.
+- Advanced: 03, 04, 07 to 13, 16, and 17 need domain background, specialised system software, deep-learning packages, or access to real-data services.
+
+```bash
 # Create an isolated Python environment
 python -m venv venv
 # macOS/Linux:
@@ -341,14 +341,18 @@ python -m pip install -r requirements.txt
 jupyter lab notebooks/
 ```
 
-Alternatively, create the Conda environment with `conda env create -f environment.yml`, then run `conda activate hands-on-neuroscience`. Notebooks 09–11 additionally require FSL, AFNI, or MRtrix3 installed on the system. CEBRA requires a PyTorch build compatible with your platform; see its notebook before opting into that path.
+Notebook 04 (NetPyNE) installs NEURON automatically through pip on Linux and macOS. Notebooks 09 (FSL), 10 (AFNI), and 11 (MRtrix3) need those CLI tools pre-installed; see each tool's official installation guide. Notebook 14 also needs `git-annex` from the system package manager (`apt install git-annex` or `brew install git-annex`). Notebooks 12 and 13 need PyTorch and PyTorch Geometric, roughly 1 GB of downloads; comment out the `torch` lines in `requirements.txt` to skip them. CEBRA needs a PyTorch build compatible with your platform.
 
-### Attribution
+To pre-fetch every sample dataset at once:
 
-All datasets, tools, and resources used in this repository are properly cited in [ATTRIBUTION.md](ATTRIBUTION.md). We are grateful to the open-science neuroscience community for making this work possible.
+```bash
+bash scripts/setup_data.sh --all
+```
 
-If you use these materials in your research or teaching, please cite the original authors of the tools and datasets (see ATTRIBUTION.md) and link back to this repository.
+### Licensing and attribution
+
+The notebooks are released under CC BY 4.0; see [LICENSE](LICENSE). Every dataset, tool, and resource they use is cited in [ATTRIBUTION.md](ATTRIBUTION.md), and the credit belongs to the open-science community that produced those resources. If you use these materials in research or teaching, cite the original authors of the tools and datasets and link back to this repository.
 
 ### Contributing
 
-Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on suggesting new resources, adding tutorial notebooks, fixing errors, and improving documentation.
+Contributions are welcome, including independent resources this list should link. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on suggesting resources, adding notebooks, fixing errors, and improving documentation.
