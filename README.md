@@ -2,10 +2,10 @@
 
 > Practical neuroscience research methods explored through executable code — from spiking neurons to whole-brain imaging and deep learning on brain data.
 
-This list has two parts, and the difference matters:
+The list is in two clearly separated parts:
 
-1. **Tutorial notebooks written for this repository.** Twenty-three end-to-end Jupyter notebooks, each a complete analysis rather than a link to a tool: simulate a cortical column, run a diffusion pipeline, decode a brain state. They are original teaching material maintained here.
-2. **A curated index of independent resources.** Courses, tutorials, textbooks, software, datasets, atlases and papers written and maintained by other people. Nothing in this part was produced by this repository's maintainer.
+1. **Curated resources (the Awesome list proper).** Courses, tutorials, textbooks, software, datasets, atlases and papers selected from the wider field. Every entry here is written and maintained by someone else; the maintainer of this list did not produce any of them.
+2. **Original tutorial notebooks (supplementary).** Twenty-three end-to-end Jupyter notebooks written for this repository, each a complete analysis rather than a link to a tool. They are labelled as original material, kept after the curated list, and are not presented as curated third-party entries.
 
 **Who is the notebook part for?** Students, early-career researchers, and anyone curious about how the brain is studied with code. The introductory notebooks assume Python and curiosity, not a neuroscience background.
 
@@ -14,11 +14,20 @@ This list has two parts, and the difference matters:
 - **[Awesome Neuroscience](https://github.com/analyticalmonk/awesome-neuroscience)** — a directory of neuroscience libraries and learning resources across multiple languages, with no executable code.
 - **[Awesome Computational Neuroscience](https://github.com/eselkin/awesome-computational-neuroscience)** — a directory of researchers and graduate programs worldwide, with no tutorials or tools.
 
-The curated part below complements those directories with hands-on material; the notebook part is the part those lists do not have.
+The curated part adds hands-on material those directories do not collect; the notebook part is the part those lists do not have.
 
 ## Contents
 
-- [Tutorial Notebooks](#tutorial-notebooks)
+- [Curated Resources](#curated-resources)
+  - [Courses and Structured Tutorials](#courses-and-structured-tutorials)
+  - [Hands-On Tutorials from Other Projects](#hands-on-tutorials-from-other-projects)
+  - [Textbooks (Free)](#textbooks-free)
+  - [Software Tools](#software-tools)
+  - [Open Datasets](#open-datasets)
+  - [Atlases & Parcellations](#atlases--parcellations)
+  - [Community](#community)
+  - [Key Papers](#key-papers)
+- [Tutorial Notebooks (Original Material)](#tutorial-notebooks-original-material)
   - [Computational Neuroscience](#computational-neuroscience)
   - [Connectomics & Circuit Neuroscience](#connectomics--circuit-neuroscience)
   - [Structural Neuroimaging](#structural-neuroimaging)
@@ -29,72 +38,6 @@ The curated part below complements those directories with hands-on material; the
   - [Molecular & Cellular Neuroscience](#molecular--cellular-neuroscience)
   - [Deep Learning & AI](#deep-learning--ai)
   - [Data Standards & Workflows](#data-standards--workflows)
-- [Curated Resources](#curated-resources)
-  - [Courses and Structured Tutorials](#courses-and-structured-tutorials)
-  - [Hands-On Tutorials from Other Projects](#hands-on-tutorials-from-other-projects)
-  - [Textbooks (Free)](#textbooks-free)
-  - [Software Tools](#software-tools)
-  - [Open Datasets](#open-datasets)
-  - [Atlases & Parcellations](#atlases--parcellations)
-  - [Community](#community)
-  - [Key Papers](#key-papers)
-
-## Tutorial Notebooks
-
-Each notebook is self-contained, with setup notes, inline explanation and references. They run in order of difficulty; the suggested route and the install steps are in the Footnotes section, so this part stays a list. Click a title to open the notebook.
-
-### Computational Neuroscience
-
-- [Spiking Neural Networks](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/01_brian2_spiking_neurons.ipynb) - Simulate LIF networks, E/I balance, STDP plasticity, and Hodgkin-Huxley dynamics using Brian2.
-- [Whole-Brain Modeling](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/03_neurolib_wholebrain.ipynb) - Run an 80-region whole-brain model (ALN neural mass), simulate BOLD, and compare to empirical HCP data using Neurolib.
-- [Cortical Column Simulation](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/04_netpyne_cortical_column.ipynb) - Build a multi-population cortical microcircuit with Hodgkin-Huxley neurons using NetPyNE and NEURON.
-
-### Connectomics & Circuit Neuroscience
-
-- [Fly neuPrint Structural Paths](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/16_fly_complete_cns_connectome.ipynb) - Explore directed sensory-to-descending circuit paths, network structure, and virtual lesions with an accessible neuPrint dataset (including MaleCNS where authorized) or a small runnable example.
-- [MICrONS Functional Connectomics](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/17_microns_functional_connectomics.ipynb) - Test the relationship between visual-response similarity and reconstructed synaptic connectivity with CAVE/MICrONS-style data.
-
-### Structural Neuroimaging
-
-- [Atlas Exploration](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/05_mri_atlas_exploration.ipynb) - Load and visualize MNI152, Schaefer, Yeo, and Destrieux atlases; extract region time series; compute FC matrices using NiBabel and Nilearn.
-- [Brain Registration](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/07_ants_registration_pipeline.ipynb) - N4 bias correction, brain extraction, and SyN nonlinear registration to MNI space using ANTsPy.
-- [FSL Structural Pipeline](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/09_fsl_structural_pipeline.ipynb) - BET skull stripping, FAST tissue segmentation, and FLIRT/FNIRT registration to MNI using FSL.
-
-### Functional Neuroimaging
-
-- [fMRI Analysis & Visualization](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/02_nilearn_fmri_analysis.ipynb) - Haxby visual decoding, resting-state networks, and ADHD functional connectome using Nilearn.
-- [Naturalistic fMRI Connectome](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/08_naturalistic_fmri_connectome.ipynb) - Pixar movie-watching fMRI, Schaefer parcellation, and children vs adults comparison using Nilearn and NiBabel.
-- [AFNI Task fMRI GLM](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/10_afni_task_fmri_glm.ipynb) - Motion correction, smoothing, GLM with 3dDeconvolve, and activation t-maps using AFNI.
-
-### Diffusion & Tractography
-
-- [DWI Tractography](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/11_mrtrix3_tractography.ipynb) - Full DWI pipeline: denoise, CSD fiber estimation, iFOD2 probabilistic tractography, and SIFT2 filtering using MRtrix3.
-
-### Electrophysiology
-
-- [MEG/EEG Analysis](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/06_mne_meg_eeg_analysis.ipynb) - Load MEG/EEG, epoch events, compute ERPs, time-frequency decomposition (Morlet), and dSPM source localization using MNE-Python.
-- [IBL Brain-wide Neuropixels](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/18_ibl_brainwide_neuropixels.ipynb) - Build peri-event firing-rate summaries and leakage-aware choice decoders for brain-wide single-unit recordings.
-
-### Neural Representation Learning
-
-- [CEBRA Neural Manifolds](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/19_cebra_neural_manifolds.ipynb) - Compare PCA, UMAP, and behavior-conditioned CEBRA embeddings, then decode position from neural population activity.
-
-### Molecular & Cellular Neuroscience
-
-- [Allen Spatial Transcriptomics](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/20_allen_spatial_transcriptomics.ipynb) - Explore spatial cell metadata and marker-gene expression with the Allen Brain Cell Atlas access tools and a lightweight example.
-
-### Deep Learning & AI
-
-- [Brain Decoding with Deep Learning](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/12_deep_learning_brain_decoding.ipynb) - Train a CNN to decode visual categories from fMRI and compare to an SVM baseline using PyTorch and Nilearn.
-- [Graph Neural Networks on Connectomes](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/13_graph_neural_networks_connectome.ipynb) - Model the brain as a graph and build a Graph Attention Network for subject classification using PyTorch Geometric.
-- [BCI Neural Decoding](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/22_bci_neural_decoding.ipynb) - **Recommended first notebook:** decode synthetic spike counts into hand velocity with a plain NumPy Ridge decoder, then learn how FALCON/DANDI benchmarks extend the idea.
-- [Neural Foundation Models](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/23_neural_foundation_models.ipynb) - **Recommended second notebook:** compare simple within-session and pooled models on an unseen-session/unseen-stimulus prediction task, then orient to pretrained neural models.
-
-### Data Standards & Workflows
-
-- [BIDS & Data Conversion](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/14_bids_pybids_dcm2niix.ipynb) - Query BIDS datasets programmatically and convert DICOM to NIfTI using PyBIDS and dcm2niix.
-- [Brain Annotation Maps](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/15_neuromaps_brain_annotations.ipynb) - Map brain statistics onto surfaces, compare against receptor and gene expression atlases, and run spin tests using Neuromaps.
-- [DANDI & NWB Remote Streaming](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/21_dandi_nwb_streaming.ipynb) - Discover a public NWB asset through DANDI, inspect it with HTTP range reads, and use bounded data slices without a full download.
 
 ## Curated Resources
 
@@ -103,6 +46,8 @@ Everything in this part is written by other people and linked, not vendored. Res
 ### Courses and Structured Tutorials
 
 - [Neuromatch Academy](https://neuromatch.io/) - Free computational neuroscience summer school with hands-on tutorials.
+- [Neuromatch Deep Learning](https://deeplearning.neuromatch.io/) - Neuromatch Academy course on deep learning methods applied to neural data.
+- [Neuromatch NeuroAI](https://neuroai.neuromatch.io/) - Public course material on the intersection of neuroscience and modern AI.
 - [Neuromatch Computational Neuroscience Course](https://compneuro.neuromatch.io/) - Full public course material from Neuromatch Academy, open for self-study.
 - [Neurohackademy](https://neurohackademy.org/) - Neuroimaging and data science summer institute, with full lecture videos on YouTube.
 - [INCF Training Space](https://training.incf.org/) - Curated neuroscience training materials from the International Neuroinformatics Coordinating Facility.
@@ -128,6 +73,9 @@ Everything in this part is written by other people and linked, not vendored. Res
 - [CAVEclient Tutorials](https://caveconnectome.github.io/CAVEclient/) - Notebooks for exploring connectomics data such as MICrONS.
 - [CEBRA Demos](https://cebra.ai/docs/demos.html) - Demonstration notebooks for behaviour-conditioned neural embeddings.
 - [Open Neuroscience](https://open-neuroscience.com/) - Directory of open-source projects with runnable examples across the field.
+- [SpikeInterface Tutorials](https://spikeinterface.readthedocs.io/en/latest/tutorials/index.html) - Spike sorting, curation, and quality-metric walkthroughs on real recordings.
+- [Scanpy Tutorials](https://scanpy.readthedocs.io/en/stable/tutorials/index.html) - Notebook workflows for single-cell transcriptomics, the upstream half of an atlas analysis.
+- [Squidpy Tutorials](https://squidpy.readthedocs.io/) - Spatial-omics tutorials for neighbourhood graphs, spatial statistics, and tissue images.
 
 ### Textbooks (Free)
 
@@ -149,6 +97,11 @@ Everything in this part is written by other people and linked, not vendored. Res
 - [SPM](https://www.fil.ion.ucl.ac.uk/spm/) - Statistical Parametric Mapping for neuroimaging in MATLAB.
 - [fMRIPrep](https://fmriprep.org/) - Robust and reproducible fMRI preprocessing pipeline.
 - [Connectome Workbench](https://www.humanconnectome.org/software/connectome-workbench) - Visualization and analysis tool for HCP surface data.
+- [3D Slicer](https://www.slicer.org/) - Open-source platform for medical image computing, visualization, and segmentation.
+- [Brainstorm](https://neuroimage.usc.edu/brainstorm/) - MATLAB application for MEG and EEG analysis and source imaging.
+- [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) - MATLAB toolbox for EEG processing, ICA, and ERP analysis.
+- [FieldTrip](https://www.fieldtriptoolbox.org/) - MATLAB toolbox for advanced analysis of MEG, EEG, and invasive electrophysiology.
+- [Neurodesk](https://neurodesk.org/) - Containerised neuroimaging software you can run in the browser, with no local install.
 
 #### Python Libraries
 
@@ -171,6 +124,10 @@ Everything in this part is written by other people and linked, not vendored. Res
 - [Elephant](https://elephant.readthedocs.io/) - Analysis of electrophysiology data: spike trains, statistics, and causality.
 - [Braindecode](https://braindecode.org/) - Deep learning on EEG, MEG, and other brain signals.
 - [MOABB](https://moabb.neurotechx.com/) - Benchmarking framework for brain-computer interface pipelines.
+- [BrainGlobe](https://brainglobe.info/) - Python tools for registering and analysing whole-brain images across species.
+- [DIPY](https://dipy.org/) - Diffusion imaging analysis in Python: reconstruction, tractography, and registration.
+- [NeuroKit2](https://neuropsychology.github.io/NeuroKit/) - Processing of ECG, EEG, EDA, and other physiological signals.
+- [MNE-NIRS](https://mne.tools/mne-nirs/) - fNIRS analysis built on the MNE-Python data structures.
 
 #### Computational Neuroscience Simulators
 
@@ -191,6 +148,9 @@ Everything in this part is written by other people and linked, not vendored. Res
 - [ADNI](https://adni.loni.usc.edu/) - Alzheimer's Disease Neuroimaging Initiative longitudinal dataset.
 - [ABCD Study](https://abcdstudy.org/) - Longitudinal brain development data from over 10,000 children.
 - [OASIS](https://www.oasis-brains.org/) - Open access series of imaging studies, with a longitudinal aging and dementia cohort.
+- [Algonauts Project](https://algonautsproject.com/) - Visual-encoding challenge with public fMRI data and evaluation code.
+- [THINGS Initiative](https://things-initiative.org/) - Large object-concept dataset with behavioural and neural similarity ratings.
+- [Cam-CAN](https://camcan-archive.mrc-cbu.cam.ac.uk/) - Lifespan MEG and MRI dataset covering the adult age range.
 - [ABIDE](https://fcon_1000.projects.nitrc.org/indi/abide/) - Autism Brain Imaging Data Exchange: resting-state fMRI across sites.
 - [Natural Scenes Dataset](https://naturalscenesdataset.org/) - 7T fMRI responses to tens of thousands of natural images, used for visual decoding.
 - [BCI Competition IV](https://www.bbci.de/competition/iv/) - Standard motor-imagery and EEG decoding datasets with evaluation code.
@@ -266,6 +226,63 @@ These papers shaped the methods used in the notebooks above.
 - Yao, Z. et al. (2021). A taxonomy of transcriptomic cell types across the isocortex and hippocampal formation. *Cell*, 184(12), 3222–3241.e26.
 - Teeters, J.L. et al. (2015). Neurodata Without Borders: Creating a common data format for neurophysiology. *Neuron*, 88(4), 629–634.
 - Wang, S. et al. (2025). Foundation model of neural activity predicts response to new stimulus types. *Nature*. https://doi.org/10.1038/s41586-025-08829-y
+
+## Tutorial Notebooks (Original Material)
+
+The entries below were written for this repository; they are not curated third-party resources. Each notebook is self-contained, with setup notes, inline explanation and references, and they run in order of difficulty. The suggested route and the install steps are in the Footnotes section. Click a title to open the notebook.
+
+### Computational Neuroscience
+
+- [Spiking Neural Networks](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/01_brian2_spiking_neurons.ipynb) - Simulate LIF networks, E/I balance, STDP plasticity, and Hodgkin-Huxley dynamics using Brian2.
+- [Whole-Brain Modeling](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/03_neurolib_wholebrain.ipynb) - Run an 80-region whole-brain model (ALN neural mass), simulate BOLD, and compare to empirical HCP data using Neurolib.
+- [Cortical Column Simulation](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/04_netpyne_cortical_column.ipynb) - Build a multi-population cortical microcircuit with Hodgkin-Huxley neurons using NetPyNE and NEURON.
+
+### Connectomics & Circuit Neuroscience
+
+- [Fly neuPrint Structural Paths](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/16_fly_complete_cns_connectome.ipynb) - Explore directed sensory-to-descending circuit paths, network structure, and virtual lesions with an accessible neuPrint dataset (including MaleCNS where authorized) or a small runnable example.
+- [MICrONS Functional Connectomics](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/17_microns_functional_connectomics.ipynb) - Test the relationship between visual-response similarity and reconstructed synaptic connectivity with CAVE/MICrONS-style data.
+
+### Structural Neuroimaging
+
+- [Atlas Exploration](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/05_mri_atlas_exploration.ipynb) - Load and visualize MNI152, Schaefer, Yeo, and Destrieux atlases; extract region time series; compute FC matrices using NiBabel and Nilearn.
+- [Brain Registration](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/07_ants_registration_pipeline.ipynb) - N4 bias correction, brain extraction, and SyN nonlinear registration to MNI space using ANTsPy.
+- [FSL Structural Pipeline](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/09_fsl_structural_pipeline.ipynb) - BET skull stripping, FAST tissue segmentation, and FLIRT/FNIRT registration to MNI using FSL.
+
+### Functional Neuroimaging
+
+- [fMRI Analysis & Visualization](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/02_nilearn_fmri_analysis.ipynb) - Haxby visual decoding, resting-state networks, and ADHD functional connectome using Nilearn.
+- [Naturalistic fMRI Connectome](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/08_naturalistic_fmri_connectome.ipynb) - Pixar movie-watching fMRI, Schaefer parcellation, and children vs adults comparison using Nilearn and NiBabel.
+- [AFNI Task fMRI GLM](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/10_afni_task_fmri_glm.ipynb) - Motion correction, smoothing, GLM with 3dDeconvolve, and activation t-maps using AFNI.
+
+### Diffusion & Tractography
+
+- [DWI Tractography](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/11_mrtrix3_tractography.ipynb) - Full DWI pipeline: denoise, CSD fiber estimation, iFOD2 probabilistic tractography, and SIFT2 filtering using MRtrix3.
+
+### Electrophysiology
+
+- [MEG/EEG Analysis](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/06_mne_meg_eeg_analysis.ipynb) - Load MEG/EEG, epoch events, compute ERPs, time-frequency decomposition (Morlet), and dSPM source localization using MNE-Python.
+- [IBL Brain-wide Neuropixels](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/18_ibl_brainwide_neuropixels.ipynb) - Build peri-event firing-rate summaries and leakage-aware choice decoders for brain-wide single-unit recordings.
+
+### Neural Representation Learning
+
+- [CEBRA Neural Manifolds](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/19_cebra_neural_manifolds.ipynb) - Compare PCA, UMAP, and behavior-conditioned CEBRA embeddings, then decode position from neural population activity.
+
+### Molecular & Cellular Neuroscience
+
+- [Allen Spatial Transcriptomics](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/20_allen_spatial_transcriptomics.ipynb) - Explore spatial cell metadata and marker-gene expression with the Allen Brain Cell Atlas access tools and a lightweight example.
+
+### Deep Learning & AI
+
+- [Brain Decoding with Deep Learning](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/12_deep_learning_brain_decoding.ipynb) - Train a CNN to decode visual categories from fMRI and compare to an SVM baseline using PyTorch and Nilearn.
+- [Graph Neural Networks on Connectomes](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/13_graph_neural_networks_connectome.ipynb) - Model the brain as a graph and build a Graph Attention Network for subject classification using PyTorch Geometric.
+- [BCI Neural Decoding](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/22_bci_neural_decoding.ipynb) - **Recommended first notebook:** decode synthetic spike counts into hand velocity with a plain NumPy Ridge decoder, then learn how FALCON/DANDI benchmarks extend the idea.
+- [Neural Foundation Models](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/23_neural_foundation_models.ipynb) - **Recommended second notebook:** compare simple within-session and pooled models on an unseen-session/unseen-stimulus prediction task, then orient to pretrained neural models.
+
+### Data Standards & Workflows
+
+- [BIDS & Data Conversion](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/14_bids_pybids_dcm2niix.ipynb) - Query BIDS datasets programmatically and convert DICOM to NIfTI using PyBIDS and dcm2niix.
+- [Brain Annotation Maps](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/15_neuromaps_brain_annotations.ipynb) - Map brain statistics onto surfaces, compare against receptor and gene expression atlases, and run spin tests using Neuromaps.
+- [DANDI & NWB Remote Streaming](https://github.com/cYoren/awesome-hands-on-neuroscience/blob/main/notebooks/21_dandi_nwb_streaming.ipynb) - Discover a public NWB asset through DANDI, inspect it with HTTP range reads, and use bounded data slices without a full download.
 
 ## Footnotes
 
