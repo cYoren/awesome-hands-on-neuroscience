@@ -12,9 +12,8 @@ The list is in two clearly separated parts:
 **How is this different from other Awesome lists?**
 
 - **[Awesome Neuroscience](https://github.com/analyticalmonk/awesome-neuroscience)** — a directory of neuroscience libraries and learning resources across multiple languages, with no executable code.
-- **[Awesome Computational Neuroscience](https://github.com/eselkin/awesome-computational-neuroscience)** — a directory of researchers and graduate programs worldwide, with no tutorials or tools.
 
-The curated part adds hands-on material those directories do not collect; the notebook part is the part those lists do not have.
+The curated part adds hands-on material that directory does not collect; the notebook part is the part it does not have.
 
 ## Contents
 
