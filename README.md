@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 (docs cleanup classification, not a line-by-line re-verification). Owner: README.md. Notebook count checked against notebooks/ at classification. Index and write rules: AGENTS.md. -->
+
 # Awesome Hands-on Neuroscience [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Practical neuroscience research methods explored through executable code — from spiking neurons to whole-brain imaging and deep learning on brain data.
@@ -294,7 +296,7 @@ The entries below were written for this repository; they are not curated third-p
 - About 2 GB of free disk space for the sample datasets the notebooks download themselves
 - For the neuroimaging CLI notebooks (09, 10, 11): FSL, AFNI, or MRtrix3 installed on your system
 
-Notebooks 01, 02, 05, and 14 are beginner-friendly (basic Python and NumPy). Notebooks 03, 04, 06, 08, and 15 are intermediate (linear algebra, signal processing). Notebooks 07, 09, 10, 11, 12, and 13 are advanced (neuroimaging concepts, CLI tools, deep learning).
+Notebooks 01, 02, 05, and 14 are beginner-friendly (basic Python and NumPy). Notebooks 03, 04, 06, 08, and 15 are intermediate (linear algebra, signal processing). Notebooks 07, 09, 10, 11, 12, and 13 are advanced (neuroimaging concepts, CLI tools, deep learning). Notebooks 16 to 23 are not difficulty-classified here; each notebook states its own prerequisites.
 
 #### Where to start
 

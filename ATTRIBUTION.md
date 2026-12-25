@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 (docs cleanup classification, not a line-by-line re-verification). Owner: ATTRIBUTION.md.  Index and write rules: AGENTS.md. -->
+
 # Attribution and Credits
 
 This educational repository builds upon the incredible work of many open-source projects, research groups, and data-sharing initiatives. We are deeply grateful to all contributors.
