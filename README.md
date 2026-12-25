@@ -4,10 +4,11 @@
 
 > Practical neuroscience research methods explored through executable code — from spiking neurons to whole-brain imaging and deep learning on brain data.
 
-The list is in two clearly separated parts:
+The list is in three clearly separated parts:
 
 1. **Curated resources (the Awesome list proper).** Courses, tutorials, textbooks, software, datasets, atlases and papers selected from the wider field. Every entry here is written and maintained by someone else; the maintainer of this list did not produce any of them.
-2. **Original tutorial notebooks (supplementary).** Twenty-three end-to-end Jupyter notebooks written for this repository, each a complete analysis rather than a link to a tool. They are labelled as original material, kept after the curated list, and are not presented as curated third-party entries.
+2. **Original interactive atlas (supplementary).** [Brain Atlas](https://cyoren.github.io/brain-atlas/) is an interactive 3D viewer of published brain maps of disorders and behavior, built by this list's maintainer. Each map keeps its authors' values and links to its paper and source files.
+3. **Original tutorial notebooks (supplementary).** Twenty-three end-to-end Jupyter notebooks written for this repository, each a complete analysis rather than a link to a tool. They are labelled as original material, kept after the curated list, and are not presented as curated third-party entries.
 
 **Who is the notebook part for?** Students, early-career researchers, and anyone curious about how the brain is studied with code. The introductory notebooks assume Python and curiosity, not a neuroscience background.
 
@@ -28,6 +29,7 @@ The curated part adds hands-on material that directory does not collect; the not
   - [Atlases & Parcellations](#atlases--parcellations)
   - [Community](#community)
   - [Key Papers](#key-papers)
+- [Brain Atlas (Original Interactive Atlas)](#brain-atlas-original-interactive-atlas)
 - [Tutorial Notebooks (Original Material)](#tutorial-notebooks-original-material)
   - [Computational Neuroscience](#computational-neuroscience)
   - [Connectomics & Circuit Neuroscience](#connectomics--circuit-neuroscience)
@@ -182,6 +184,8 @@ Everything in this part is written by other people and linked, not vendored. Res
 - [Brainnetome](https://atlas.brainnetome.org/) - Connectivity-based parcellation with 246 cortical and subcortical regions.
 - [Melbourne Subcortical Atlas](https://github.com/yetianmed/subcortex) - Fine-grained 5-scale parcellation of subcortical structures.
 
+To see published brain maps on a 3D cortex, open [Brain Atlas](#brain-atlas-original-interactive-atlas), the original interactive tool below.
+
 ### Community
 
 - [NeuroStars](https://neurostars.org/) - Q&A forum for neuroimaging, the equivalent of Stack Overflow for brain imaging.
@@ -227,6 +231,18 @@ These papers shaped the methods used in the notebooks above.
 - Yao, Z. et al. (2021). A taxonomy of transcriptomic cell types across the isocortex and hippocampal formation. *Cell*, 184(12), 3222–3241.e26.
 - Teeters, J.L. et al. (2015). Neurodata Without Borders: Creating a common data format for neurophysiology. *Neuron*, 88(4), 629–634.
 - Wang, S. et al. (2025). Foundation model of neural activity predicts response to new stimulus types. *Nature*. https://doi.org/10.1038/s41586-025-08829-y
+
+## Brain Atlas (Original Interactive Atlas)
+
+**[Brain Atlas](https://cyoren.github.io/brain-atlas/)** is an interactive 3D brain atlas of published brain maps, built and maintained by the maintainer of this list. It is the interactive companion to the notebooks: it takes maps you meet in papers and puts them on one cortex you can turn.
+
+- See where depression, Parkinson's disease, OCD and other disorders and behaviors show up in published brain maps.
+- Pick a spot on the brain and see which studies found something there.
+- Compare two maps side by side, inspect a map's paper and source files, and check how much published maps agree in Metascience.
+- Study the parts of the brain step by step, with a quiz and a source for every fact.
+- Explore white matter pathways, scalp sensor positions and TMS targets.
+
+It runs in the browser at [cyoren.github.io/brain-atlas](https://cyoren.github.io/brain-atlas/). The source is [cYoren/brain-atlas](https://github.com/cYoren/brain-atlas) under Apache-2.0. Research tool, not for clinical decisions.
 
 ## Tutorial Notebooks (Original Material)
 
