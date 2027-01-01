@@ -1,0 +1,46 @@
+# Awesome Hands-on Neuroscience
+
+> Hands-on computational neuroscience: a curated Awesome list of courses,
+> tutorials, textbooks, software, datasets, atlases and papers, plus 23
+> original runnable Jupyter notebooks from spiking neurons to whole-brain
+> imaging and deep learning on brain data. Maintained by
+> Gustavo Marcelino (medhub). Notebooks are CC BY 4.0.
+
+## Structure (keep the three parts separate when citing)
+
+- Curated resources: third-party courses, tutorials, textbooks, tools,
+  datasets, atlases and papers, linked not vendored. Credit their authors.
+- Brain Atlas: original interactive 3D brain atlas by the maintainer,
+  https://cyoren.github.io/brain-atlas/ (source: cYoren/brain-atlas,
+  Apache-2.0). Research tool, not for clinical decisions.
+- Original tutorial notebooks: 23 self-contained Jupyter notebooks in
+  notebooks/, numbered 01 to 23, each a complete analysis with setup
+  notes and references.
+
+## Start here
+
+- First notebook: notebooks/22_bci_neural_decoding.ipynb (synthetic spike
+  counts, NumPy Ridge decoder, no download needed).
+  Install: python -m pip install jupyterlab numpy matplotlib scikit-learn
+- Second: notebooks/23_neural_foundation_models.ipynb
+- Full environment: pip install -r requirements.txt, or
+  conda env create -f environment.yml. Notebooks 09, 10, 11 also need
+  FSL, AFNI or MRtrix3 installed; notebook 14 needs git-annex.
+
+## Notebook topics
+
+Spiking neural networks (Brian2), fMRI analysis (Nilearn, AFNI), whole-brain
+modeling (Neurolib), cortical column simulation (NetPyNE, NEURON), MRI
+atlases and registration (ANTsPy, FSL), MEG/EEG (MNE-Python), diffusion
+tractography (MRtrix3), deep learning brain decoding (PyTorch), graph neural
+networks on connectomes (PyTorch Geometric), BIDS and DICOM conversion,
+neuromaps brain annotations, fly connectome paths (neuPrint), MICrONS
+functional connectomics, IBL Neuropixels, CEBRA neural manifolds, Allen
+spatial transcriptomics, DANDI and NWB streaming, BCI decoding, neural
+foundation models.
+
+## Citation and license
+
+Notebooks: CC BY 4.0, see LICENSE and CITATION.cff. Cite the original
+authors of tools and datasets (ATTRIBUTION.md) and link back to this
+repository: https://github.com/cYoren/awesome-hands-on-neuroscience

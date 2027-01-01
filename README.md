@@ -18,6 +18,28 @@ The list is in three clearly separated parts:
 
 The curated part adds hands-on material that directory does not collect; the notebook part is the part it does not have.
 
+## Start here: run a neuroscience notebook
+
+New to computational neuroscience, neuroimaging or neural data analysis?
+Start with the BCI Neural Decoding notebook: it builds its own small
+dataset, so it needs no account, download or brain-data file.
+
+```bash
+git clone https://github.com/cYoren/awesome-hands-on-neuroscience.git
+cd awesome-hands-on-neuroscience
+python -m pip install jupyterlab numpy matplotlib scikit-learn
+jupyter lab notebooks/22_bci_neural_decoding.ipynb
+```
+
+From there, the 23 original Jupyter notebooks cover spiking neural
+networks (Brian2, NetPyNE, NEURON), whole-brain modeling, fMRI analysis
+and connectomes (Nilearn, FSL, AFNI), diffusion tractography (MRtrix3),
+MEG and EEG analysis (MNE-Python), BIDS and NWB data standards, and deep
+learning on brain data (PyTorch, graph neural networks, neural foundation
+models). Full setup, prerequisites and a suggested learning route are in
+[Getting Started](#getting-started) at the end of this README. A
+machine-readable summary for AI assistants is in [llms.txt](llms.txt).
+
 ## Contents
 
 - [Curated Resources](#curated-resources)
