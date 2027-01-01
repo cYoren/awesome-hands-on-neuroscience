@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these notebooks or this list in research or teaching, please cite it as below, cite the original authors of the tools and datasets used (see ATTRIBUTION.md), and link back to the repository."
+type: dataset
+title: "Awesome Hands-on Neuroscience: curated resources and runnable notebooks for computational neuroscience"
+abstract: >-
+  A curated Awesome list of hands-on computational neuroscience courses,
+  tutorials, textbooks, software, datasets, atlases and papers, plus 23
+  original self-contained Jupyter notebooks covering spiking neural
+  networks, neuroimaging (fMRI, MEG/EEG, diffusion), connectomics, BIDS
+  and NWB data standards, and deep learning on brain data.
+license: CC-BY-4.0
+repository-code: "https://github.com/cYoren/awesome-hands-on-neuroscience"
+authors:
+  - given-names: "Gustavo"
+    family-names: "Marcelino"
+    affiliation: "medhub"
+keywords:
+  - computational neuroscience
+  - neuroscience tutorials
+  - jupyter notebooks
+  - neuroimaging
+  - connectomics
+  - spiking neural networks
+  - fmri
+  - awesome list
